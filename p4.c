@@ -1,3 +1,6 @@
+/* Name : Pal Riteshkumar Patel 
+   Roll no. IT079 
+   Class : F1 */
 #include<stdio.h>
 
 int* findMax( int *arr , int n )
